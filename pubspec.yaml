@@ -1,0 +1,98 @@
+name: shar
+description: "A new Flutter project."
+publish_to: "none"
+version: 1.0.0+1
+environment:
+  sdk: ^3.6.0
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  speech_to_text: ^7.0.0
+  flutter_tts: ^4.2.2
+  clipboard: ^0.1.3
+  http: ^1.3.0
+  flutter_svg: ^2.0.17
+  printing: ^5.14.2
+  pdf: ^3.11.3
+  google_fonts: ^6.3.3
+  sqflite: ^2.4.1 # local db
+  path_provider: ^2.1.5
+  shared_preferences: ^2.5.2
+  flutter_native_splash: ^2.4.4
+  share_plus: ^10.1.4
+  image_picker: ^1.1.2
+  permission_handler: ^11.4.0
+  crop_your_image: ^2.0.0
+  syncfusion_flutter_pdfviewer: ^29.1.35
+  file_picker: ^10.0.0
+  flutter_pdfview: ^1.4.0
+  dtd: ^4.0.0
+  flutter_lints: ^6.0.0
+  json_rpc_2: ^4.0.0
+  path: ^1.9.1
+  stack_trace: ^1.12.1
+  url_launcher: ^6.3.2
+  web: ^1.1.1
+  intl: ^0.18.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  # rules and activating additional ones.
+
+# The following section is specific to Flutter packages.
+flutter:
+  # The following line ensures that the Material Icons font is
+  # included with your application, so that you can use the icons in
+  # the material Icons class.
+  uses-material-design: true
+
+  # To add assets to your application, add an assets section, like this:
+  assets:
+    - assets/images/logo.jpg
+    - assets/images/splash1.jpg
+    - assets/images/splash2.png
+    - assets/images/splash3.png
+    - assets/images/t1.jpg
+    - assets/images/t2.jpg
+    - assets/images/t3.jpg
+    - assets/images/t4.jpg
+    - assets/images/TemplateCreative.jpg
+    - assets/images/TemplateProfessional1.jpg
+    - assets/images/ModernTemplate.jpg
+  #   - images/a_dot_ham.jpeg
+
+  fonts:
+    - family: Poppins
+      fonts:
+        - asset: assets/fonts/Poppins-Bold.ttf
+        - asset: assets/fonts/Poppins-Regular.ttf
+        - asset: assets/fonts/Poppins-Italic.ttf
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: assets/images/image.png
+
+flutter_native_splash:
+  color: "#ffffff" # Background color
+  image: assets/images/logo.jpg # Your splash image path
+  android: true
+  ios: true
+  fullscreen: true
+  android_gravity: center
+  ios_content_mode: center
+  android_12:
+    image: assets/images/logo.jpg
+    icon_background_color: "#ffffff"
+    color: "#ffffff"
+  #         style: italic
+  #   - family: Trajan Pro
+  #     fonts:
+  #       - asset: fonts/TrajanPro.ttf
+  #       - asset: fonts/TrajanPro_Bold.ttf
+  #         weight: 700
+  #
+  # For details regarding fonts from package dependencies,
+  # see https://flutter.dev/to/font-from-package
