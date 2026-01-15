@@ -57,11 +57,11 @@ flutter:
     - assets/images/splash3.png
     - assets/images/t1.jpg
     - assets/images/t2.jpg
-    - assets/images/t3.jpg
-    - assets/images/t4.jpg
-    - assets/images/TemplateCreative.jpg
-    - assets/images/TemplateProfessional1.jpg
-    - assets/images/ModernTemplate.jpg
+    # - assets/images/t3.jpg
+    # - assets/images/t4.jpg
+    # - assets/images/TemplateCreative.jpg
+    # - assets/images/TemplateProfessional1.jpg
+    # - assets/images/ModernTemplate.jpg
   #   - images/a_dot_ham.jpeg
 
   fonts:

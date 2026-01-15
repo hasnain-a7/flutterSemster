@@ -74,12 +74,12 @@ class DashboardPage extends StatelessWidget {
             _featureCard(
               icon: Icons.picture_as_pdf_outlined,
               title: "PDF Viewer",
-              description: "Open and view your PDF documents easily.",
+              description: "Open and sign your PDF documents.",
               buttonText: "Open PDF",
               onPressed: () {
                 Navigator.push(
                   context,
-                  MaterialPageRoute(builder: (_) => PdfViewerScreen()),
+                  MaterialPageRoute(builder: (_) => const PdfPickerScreen()),
                 );
               },
             ),
@@ -177,13 +177,12 @@ class DashboardPage extends StatelessWidget {
   // ---------------- QUICK ACTIONS ----------------
 
   Widget _quickActions(BuildContext context) {
-   final List<Map<String, dynamic>> items = [
-  {'icon': Icons.upload, 'label': 'Upload'},
-  {'icon': Icons.share, 'label': 'Share'},
-  {'icon': Icons.save, 'label': 'Save'},
-  {'icon': Icons.collections_bookmark, 'label': 'My Resumes'},
-];
-
+    final List<Map<String, dynamic>> items = [
+      {'icon': Icons.upload, 'label': 'Upload'},
+      {'icon': Icons.share, 'label': 'Share'},
+      {'icon': Icons.save, 'label': 'Save'},
+      {'icon': Icons.collections_bookmark, 'label': 'My Resumes'},
+    ];
 
     return GridView.builder(
       shrinkWrap: true,
@@ -219,8 +218,7 @@ class DashboardPage extends StatelessWidget {
             child: Column(
               mainAxisAlignment: MainAxisAlignment.center,
               children: [
-                Icon(items[index]['icon'], color: primaryBlue);
-
+                Icon(items[index]['icon'], color: primaryBlue),
                 const SizedBox(height: 6),
                 Text(
                   items[index]['label'],
